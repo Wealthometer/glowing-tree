@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-03T21:42:54",
+                     "branch":  "refactor/update-handler-5729",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  9802,
+                 "type":  "user",
+                 "payload":  "NvuMxyqGLkRidhAVCePIEamDpsTrwXQK",
+                 "priority":  4,
+                 "status":  "inactive"
+             }
+}
