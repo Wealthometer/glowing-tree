@@ -1,0 +1,12 @@
+# Generated: 2026-12-03 21:31:32
+environment: production
+
+service:
+  name: olsknjwf
+  port: 3774
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 26
+  quality: excellent
