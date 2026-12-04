@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 05:25:36
+environment: production
+
+service:
+  name: zmnxgdqw
+  port: 3318
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 35
+  quality: buggy
