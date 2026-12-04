@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:31:00
+environment: production
+
+service:
+  name: zkuobsia
+  port: 3865
+  replicas: 2
+
+settings:
+  debug: true
+  timeout: 53
+  quality: excellent
