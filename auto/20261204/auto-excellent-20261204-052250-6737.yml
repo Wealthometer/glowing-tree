@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:22:50
+environment: staging
+
+service:
+  name: yfpuqrwi
+  port: 3379
+  replicas: 2
+
+settings:
+  debug: false
+  timeout: 46
+  quality: excellent
