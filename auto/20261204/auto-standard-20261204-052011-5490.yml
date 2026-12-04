@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 05:20:11
+environment: development
+
+service:
+  name: uzhdrlec
+  port: 3418
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 17
+  quality: standard
