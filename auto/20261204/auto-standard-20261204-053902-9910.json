@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T05:39:02",
+                     "branch":  "bugfix/fix-config-4752",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  9261,
+                 "type":  "event",
+                 "payload":  "tJWNcOkeTPSvrfERMAuDGXbqCYHKzino",
+                 "priority":  5,
+                 "status":  "inactive"
+             }
+}
