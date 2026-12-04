@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 03:31:36
+environment: production
+
+service:
+  name: yoekzuih
+  port: 3109
+  replicas: 2
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 21
+  quality: buggy
