@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:29:54
+environment: staging
+
+service:
+  name: fpadvuhr
+  port: 3714
+  replicas: 4
+
+settings:
+  debug: true
+  timeout: 47
+  quality: standard
