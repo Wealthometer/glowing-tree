@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:37:51
+environment: production
+
+service:
+  name: gqsbkvuh
+  port: 3285
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 27
+  quality: standard
